@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Connectiva</title>
+
+  <!-- IMPORTANT FOR MOBILE -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Segoe UI", sans-serif;
+    }
+
+    body {
+      background: linear-gradient(135deg, #0f5f6d, #1d5ed7);
+      color: white;
+    }
+
+    /* ================= NAVBAR ================= */
+
+    .navbar {
+      margin: 20px;
+      padding: 15px 30px;
+      background: rgba(255, 255, 255, 0.85);
+      border-radius: 16px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+    }
+
+    .logo {
+      font-weight: bold;
+      color: #0f5f6d;
+      font-size: 22px;
+    }
+
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+
+    nav a {
+      margin: 6px 10px;
+      text-decoration: none;
+      color: #333;
+      padding: 8px 14px;
+      border-radius: 12px;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      background-color: #fdfdfd;
+    }
+
+    .nav-btn {
+      padding: 10px 18px;
+      border: none;
+      border-radius: 14px;
+      background: linear-gradient(90deg, #0f5f6d, #1d5ed7);
+      color: white;
+      cursor: pointer;
+    }
+
+    /* ================= HERO ================= */
+
+    .hero {
+      padding: 60px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 40px;
+    }
+
+    .SALMAN {
+      max-width: 50%;
+    }
+
+    .SALMAN h1 {
+      font-size: 56px;
+      margin-bottom: 20px;
+    }
+
+    .SALMAN p {
+      font-size: 18px;
+      margin-bottom: 30px;
+      line-height: 1.6;
+    }
+
+    .buttons {
+      display: flex;
+      gap: 15px;
+    }
+
+    .buttons button {
+      padding: 14px 22px;
+      border-radius: 14px;
+      border: none;
+      cursor: pointer;
+    }
+
+    .BOOK {
+      background: white;
+      color: #0f5f6d;
+      font-weight: bold;
+    }
+
+    .SEE {
+      background: transparent;
+      border: 2px solid white;
+      color: white;
+    }
+
+    .SALMANKHAN {
+      width: 45%;
+    }
+
+    .video {
+      background: rgba(255,255,255,0.2);
+      padding: 18px;
+      border-radius: 22px;
+    }
+
+    .video img {
+      width: 100%;
+      border-radius: 18px;
+    }
+
+    /* ================= RESPONSIVE ================= */
+
+    @media (max-width: 992px) {
+
+      .navbar {
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+      }
+
+      .hero {
+        flex-direction: column;
+        padding: 40px 20px;
+        text-align: center;
+      }
+
+      .SALMAN {
+        max-width: 100%;
+      }
+
+      .SALMAN h1 {
+        font-size: 38px;
+      }
+
+      .SALMAN p {
+        font-size: 16px;
+      }
+
+      .buttons {
+        flex-direction: column;
+        align-items: center;
+      }
+
+      .buttons button {
+        width: 100%;
+        max-width: 260px;
+      }
+
+      .SALMANKHAN {
+        width: 100%;
+      }
+    }
+
+    @media (max-width: 480px) {
+
+      .SALMAN h1 {
+        font-size: 30px;
+      }
+
+      .SALMAN p {
+        font-size: 15px;
+      }
+
+      .nav-btn {
+        width: 100%;
+      }
+    }
+
+  </style>
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="logo">Connectiva</div>
+
+    <nav>
+      <a href="#">Home</a>
+      <a href="#">What We Do</a>
+      <a href="#">Our Team</a>
+      <a href="#">Blog</a>
+      <a href="#">Contact</a>
+    </nav>
+
+    <button class="nav-btn">Book a Call</button>
+  </header>
+
+  <section class="hero">
+
+    <div class="SALMAN">
+      <h1>Where Science<br>Meets Clarity</h1>
+      <p>
+        Scientific clarity meets communication strategy —
+        specializing in rare diseases and cardiovascular science.
+      </p>
+
+      <div class="buttons">
+        <button class="BOOK">Book a Consultation</button>
+        <button class="SEE">See Our Work</button>
+      </div>
+    </div>
+
+    <div class="SALMANKHAN">
+      <div class="video">
+        <img src="HELLO.png" alt="video">
+      </div>
+    </div>
+
+  </section>
+
+</body>
+</html>
